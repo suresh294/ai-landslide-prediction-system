@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.code-workspace
+
+# Test, build, and temporary files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.tmp
+*.swp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

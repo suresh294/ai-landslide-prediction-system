@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Landslide Monitoring Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>AI Landslide Prediction Dashboard</h1>
+
+<div class="card">
+    <h2>Soil Moisture</h2>
+    <p>{{ data.soil }}</p>
+</div>
+
+<div class="card">
+    <h2>Tilt Value</h2>
+    <p>{{ data.tilt }}</p>
+</div>
+
+<div class="card risk">
+    <h2>Risk Level</h2>
+    <p>{{ data.risk }}</p>
+</div>
+
+</div>
+
+</body>
+</html>
