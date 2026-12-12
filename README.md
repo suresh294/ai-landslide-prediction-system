@@ -200,6 +200,4 @@ To configure the ESP32 server connection, set `YOUR_SERVER_IP` in the sketch to 
 - Add authenticated communication, input rate limiting, persistent readings, and operational logging.
 - Add a safe dashboard refresh mechanism and test the complete system with hardware under controlled conditions.
 
-## Author
 
-Project author: add your name and GitHub profile here before publishing.
